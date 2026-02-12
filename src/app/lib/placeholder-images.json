@@ -1,0 +1,11 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "trophy-bg",
+      "description": "Gold trophy on a clean background",
+      "imageUrl": "https://picsum.photos/seed/trophy/800/600",
+      "imageHint": "golden trophy"
+    }
+  ]
+}
